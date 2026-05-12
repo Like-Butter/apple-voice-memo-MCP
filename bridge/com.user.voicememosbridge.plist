@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <!-- Service identifier -->
+    <key>Label</key>
+    <string>com.user.voicememosbridge</string>
+
+    <!-- Run the bridge in watch mode -->
+    <!-- NOTE: Update the path below to match where you cloned the repo -->
+    <key>ProgramArguments</key>
+    <array>
+        <string>/usr/bin/python3</string>
+        <string>/path/to/voice-memos-mcp/bridge/voice_memos_bridge.py</string>
+        <string>--watch</string>
+    </array>
+
+    <!-- Run continuously -->
+    <key>KeepAlive</key>
+    <true/>
+
+    <!-- Restart if it crashes -->
+    <key>ThrottleInterval</key>
+    <integer>30</integer>
+
+    <!-- Don't start automatically on boot (user must manually load) -->
+    <key>RunAtLoad</key>
+    <false/>
+
+    <!-- Run as current user (not root) -->
+    <!-- The setup_service.sh script will replace this with your username -->
+    <key>UserName</key>
+    <string>YOUR_USERNAME</string>
+
+    <!-- Working directory -->
+    <key>WorkingDirectory</key>
+    <string>~</string>
+
+    <!-- Environment -->
+    <key>EnvironmentVariables</key>
+    <dict>
+        <key>HOME</key>
+        <string>~</string>
+        <key>PATH</key>
+        <string>/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin</string>
+    </dict>
+
+    <!-- Redirect output to log files -->
+    <key>StandardOutPath</key>
+    <string>~/.voice-memos-bridge/bridge.log</string>
+    <key>StandardErrorPath</key>
+    <string>~/.voice-memos-bridge/bridge.error.log</string>
+
+    <!-- Low priority background service -->
+    <key>ProcessType</key>
+    <string>Background</string>
+</dict>
+</plist>

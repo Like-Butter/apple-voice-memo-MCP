@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "voice-memos": {
+      "command": "python3",
+      "args": [
+        "/path/to/voice-memos-mcp/voice_memos_mcp_safe.py"
+      ]
+    }
+  }
+}

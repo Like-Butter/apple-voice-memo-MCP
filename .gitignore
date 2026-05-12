@@ -1,0 +1,43 @@
+# Personal configs
+.cursor/
+.cursor/mcp.json
+
+# Internal docs
+AGENT_HANDOVER_GITHUB.md
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+
+# Export data (user's private transcripts)
+.voice-memos-bridge/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv/
